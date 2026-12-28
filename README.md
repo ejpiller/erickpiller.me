@@ -6,7 +6,7 @@ Static HTML and CSS for Erick Piller’s portfolio. There is no build step: ever
 | --- | --- |
 | `site/index.html` | Home and portfolio |
 | `site/about.html` | About Me |
-| `site/contact.html` | Contact (posts to the existing Google Form) |
+| `site/contact.html` | Contact (sends to the existing Google Form) |
 | `site/nomad.html` | NOMA(D) case study |
 | `site/home.html` | Redirect from the old `/home` address |
 | `site/assets/site.js` | Opens courses, videos, and the tool on the page, and runs the line-break demo. Without it, everything opens as ordinary links. |

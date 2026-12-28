@@ -154,6 +154,11 @@ a:hover { text-decoration-thickness: 4px; }
 .letter textarea { height: 15rem; margin-top: .25rem; resize: vertical; background-image: linear-gradient(transparent calc(2.5rem - 1px), #8c93b0 0); background-size: 100% 2.5rem; background-attachment: local; }
 .letter .field { margin-top: 1.5rem; }
 .letter .button { margin-top: 2rem; }
+.letter .button:disabled { background: #6b7396; cursor: default; }
+.letter .status:not(:empty) { margin-top: 1.25rem; }
+.letter.sent .status:not(:empty) { margin-top: 0; }
+.letter.sent > :not(.status) { display: none; }
+.letter.sent .status { font: 400 1.5rem/1.4 var(--serif); }
 
 /* Case study */
 .case-top { padding-block: clamp(2rem, 5vw, 4rem) clamp(2.5rem, 5vw, 4rem); }
