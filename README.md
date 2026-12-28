@@ -15,7 +15,7 @@ The Storyline courses, Remove Line Breaks, the measurement graphic, and the part
 
 ## Design
 
-The site shows an editor at work. Blue pencil (`--pencil`) is reserved for edits, links, and buttons; pink is galley-proof paper; each project panel takes its color from the project. Colors are set at the top of `site/assets/style.css`.
+The site shows an editor at work. Blue pencil (`--pencil`) is reserved for edits, links, and buttons; everything else is navy, cool gray, or white, so the projects supply the color. Colors are set at the top of `site/assets/style.css`.
 
 Type: Besley for headings, Atkinson Hyperlegible Next for text, Covered By Your Grace for pencil marks. All are self-hosted.
 
