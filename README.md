@@ -42,19 +42,15 @@ Nothing in this repository changes DNS. These steps are for GitHub Pages. The si
 **At Squarespace Domains** (choose erickpiller.me, then its DNS settings)
 
 2. Edit the `www` CNAME record. Change its value from `ghs.googlehosted.com` to `ejpiller.github.io`, with no `https://` and no repository name.
-3. The bare domain currently goes through Squarespace (A record `198.49.23.144`), probably because of a forwarding rule. Remove that rule and any existing A record for `@`, then add four A records for `@`:
-   - `185.199.108.153`
-   - `185.199.109.153`
-   - `185.199.110.153`
-   - `185.199.111.153`
+3. Leave the bare domain alone. Squarespace already forwards `erickpiller.me` to `www.erickpiller.me`, including paths such as `/about`, over both HTTP and HTTPS. (The rule is under the domain’s Website panel, in “Domain Forwarding Rules.”) If that forwarding ever stops, remove the rule and add four A records for `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, and `185.199.111.153`.
 4. Leave the two MX records (`mxa.mailgun.org` and `mxb.mailgun.org`) and the TXT record beginning `v=spf1` alone. They handle the domain’s email. Leave the nameservers alone too.
 
 **Afterward**
 
-5. Wait for the change to spread. The old `www` record can be cached for up to an hour and the old bare-domain record for up to four hours.
+5. Wait for the change to spread. The old `www` record can be cached for up to an hour.
 6. Back in Settings > Pages, turn on “Enforce HTTPS.” GitHub says this can take up to 24 hours to become available.
 7. Check that `https://www.erickpiller.me` and `erickpiller.me` both open the new site.
 
-**To undo:** set the `www` CNAME back to `ghs.googlehosted.com`, replace the four A records with the Squarespace forwarding rule, and remove the custom domain on GitHub. Keep the old Google Site until the new one has been working for a few days.
+**To undo:** set the `www` CNAME back to `ghs.googlehosted.com` and remove the custom domain on GitHub. Keep the old Google Site until the new one has been working for a few days.
 
 Records as of December 28, 2026. Cloudflare Pages can serve `www` through a CNAME too, but serving the bare domain there requires moving the nameservers to Cloudflare.
