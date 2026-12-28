@@ -43,8 +43,9 @@ a:hover { text-decoration-color: var(--red); }
 .big i { width: 5rem; }
 
 /* Header */
-.masthead { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.5rem; font-weight: 500; }
+.masthead { position: relative; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 1rem 2rem; padding-block: 1.5rem; }
 .masthead a { text-decoration: none; }
+.masthead .name { font-size: 1.625rem; font-weight: 700; line-height: 1.1; letter-spacing: -.02em; }
 .masthead ul { display: flex; gap: 2rem; padding: 0; list-style: none; }
 .masthead li a { display: block; padding-bottom: .15rem; border-bottom: 4px solid transparent; }
 .masthead li a:hover, .masthead li a[aria-current] { border-color: var(--red); }
@@ -198,6 +199,8 @@ a:hover { text-decoration-color: var(--red); }
   .case { padding-top: 4rem; }
 }
 @media (max-width: 40rem) {
+  .masthead { padding-bottom: 2.25rem; }
+  .masthead .name { width: 100%; font-size: 2rem; }
   .case-head .shape { display: none; }
   .case-top p { max-width: none; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; min-height: 0; padding-bottom: 2.5rem; }
