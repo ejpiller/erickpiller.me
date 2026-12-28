@@ -54,6 +54,7 @@
   var form = document.querySelector("form.letter");
   if (!form || !window.fetch) return;
   var button = form.querySelector("button");
+  var label = button.querySelector("span");
   var status = form.querySelector(".status");
 
   form.addEventListener("submit", function (e) {
@@ -61,7 +62,7 @@
     if (button.disabled) return;
     var data = new URLSearchParams(new FormData(form));
     button.disabled = true;
-    button.textContent = "Sending…";
+    label.textContent = "Sending…";
     status.textContent = "";
 
     fetch(form.action, { method: "POST", mode: "no-cors", credentials: "omit", body: data })
@@ -79,7 +80,7 @@
         status.textContent = "Your message didn’t go through. Check your connection and try again, or use the other route: ";
         status.appendChild(link);
         button.disabled = false;
-        button.textContent = "Send message";
+        label.textContent = "Send message";
       });
   });
 })();
