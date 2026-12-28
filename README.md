@@ -11,13 +11,13 @@ Static HTML and CSS for Erick Piller’s portfolio. There is no build step: ever
 | `site/home.html` | Redirect from the old `/home` address |
 | `site/assets/site.js` | Opens courses, videos, and the tool on the page, and runs the line-break demo. Without it, everything opens as ordinary links. |
 
-The Storyline courses, Remove Line Breaks, the measurement graphic, and the participant guide are served from the `piller` S3 bucket. The two videos are on YouTube.
+Interrobang is linked at interrobang.fyi. The Storyline courses, Remove Line Breaks, the measurement graphic, and the participant guide are served from the `piller` S3 bucket. The two videos are on YouTube.
 
 ## Design
 
 The site shows an editor at work. Blue pencil (`--pencil`) is reserved for edits, links, and buttons; everything else is navy, cool gray, or white, so the projects supply the color. Colors are set at the top of `site/assets/style.css`.
 
-Type: Besley for headings, Atkinson Hyperlegible Next for text, Covered By Your Grace for pencil marks. All are self-hosted.
+Type: Schibsted Grotesk throughout, self-hosted.
 
 ## Preview locally
 
