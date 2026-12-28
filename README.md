@@ -9,9 +9,15 @@ Static HTML and CSS for Erick Piller’s portfolio. There is no build step: ever
 | `site/contact.html` | Contact (posts to the existing Google Form) |
 | `site/nomad.html` | NOMA(D) case study |
 | `site/home.html` | Redirect from the old `/home` address |
-| `site/assets/viewer.js` | Opens courses, videos, and the tool on the page. Without it, they open as ordinary links. |
+| `site/assets/site.js` | Opens courses, videos, and the tool on the page, and runs the line-break demo. Without it, everything opens as ordinary links. |
 
 The Storyline courses, Remove Line Breaks, the measurement graphic, and the participant guide are served from the `piller` S3 bucket. The two videos are on YouTube.
+
+## Design
+
+The site shows an editor at work. Blue pencil (`--pencil`) is reserved for edits, links, and buttons; pink is galley-proof paper; each project panel takes its color from the project. Colors are set at the top of `site/assets/style.css`.
+
+Type: Besley for headings, Atkinson Hyperlegible Next for text, Covered By Your Grace for pencil marks. All are self-hosted.
 
 ## Preview locally
 

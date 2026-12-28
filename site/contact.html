@@ -10,15 +10,17 @@
   <meta property="og:title" content="Contact | Erick Piller">
   <meta property="og:description" content="Get in touch with Erick Piller.">
   <meta property="og:url" content="https://www.erickpiller.me/contact">
-  <meta property="og:image" content="https://www.erickpiller.me/assets/img/storyline-demo.webp">
+  <meta property="og:image" content="https://www.erickpiller.me/assets/img/share.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preload" href="assets/fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/besley.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/pencil.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body class="letter-page">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="wrap">
-    <nav class="site-nav" aria-label="Main">
+  <header class="masthead wrap">
+    <a class="name" href="./">Erick Piller</a>
+    <nav aria-label="Main">
       <ul>
         <li><a href="./">Home</a></li>
         <li><a href="about">About Me</a></li>
@@ -26,15 +28,20 @@
       </ul>
     </nav>
   </header>
-
-  <main id="main">
-    <div class="opening wrap">
+  <main id="main" class="letter-grid wrap">
+    <div class="aside">
       <h1>Contact</h1>
       <p>To get in touch with me, please complete this form.</p>
+      <p>Your message goes through Google Forms, which will show a confirmation page. You can also <a href="https://docs.google.com/forms/d/e/1FAIpQLScs7zEj_IcK_2shIFjqDclumul2ZzOL7yWf8Ol0AUZ0aNn3EA/viewform">open the form there</a>.</p>
     </div>
-    <div class="wrap">
-      <!-- Posts to the existing Google Form. The entry.* names are that form’s field IDs. -->
-      <form class="contact" action="https://docs.google.com/forms/d/e/1FAIpQLScs7zEj_IcK_2shIFjqDclumul2ZzOL7yWf8Ol0AUZ0aNn3EA/formResponse" method="post">
+    <!-- Posts to the existing Google Form. The entry.* names are that form’s field IDs. -->
+    <form class="letter" action="https://docs.google.com/forms/d/e/1FAIpQLScs7zEj_IcK_2shIFjqDclumul2ZzOL7yWf8Ol0AUZ0aNn3EA/formResponse" method="post">
+      <p class="pencil" aria-hidden="true">Dear Erick,</p>
+      <div class="field">
+        <label for="message">Message</label>
+        <textarea id="message" name="entry.214963650" required></textarea>
+      </div>
+      <div class="row">
         <div>
           <label for="name">Name</label>
           <input id="name" name="entry.1317077599" autocomplete="name" required>
@@ -43,18 +50,10 @@
           <label for="email">Email address</label>
           <input id="email" name="entry.1504346303" type="email" autocomplete="email" required>
         </div>
-        <div>
-          <label for="message">Message</label>
-          <textarea id="message" name="entry.214963650" required></textarea>
-        </div>
-        <button class="button" type="submit">Send message</button>
-      </form>
-      <p class="contact-note">Your message goes through Google Forms, which will show a confirmation page. You can also <a href="https://docs.google.com/forms/d/e/1FAIpQLScs7zEj_IcK_2shIFjqDclumul2ZzOL7yWf8Ol0AUZ0aNn3EA/viewform">open the form there</a>.</p>
-    </div>
+      </div>
+      <button class="button" type="submit">Send message</button>
+    </form>
   </main>
-
-  <footer class="site-footer wrap">
-    <a href="https://www.linkedin.com/in/erick-piller/">LinkedIn</a>
-  </footer>
+  <footer class="wrap plain-footer"><a href="https://www.linkedin.com/in/erick-piller/">LinkedIn</a></footer>
 </body>
 </html>

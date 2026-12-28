@@ -35,3 +35,15 @@
     });
   });
 })();
+
+// Remove Line Breaks demo on the home page.
+(function () {
+  var button = document.querySelector("[data-join]");
+  if (!button) return;
+  var text = document.getElementById(button.getAttribute("aria-controls"));
+  button.hidden = false;
+  button.addEventListener("click", function () {
+    var joined = text.classList.toggle("joined");
+    button.textContent = joined ? "Put them back" : "Remove line breaks";
+  });
+})();
