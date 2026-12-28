@@ -1,0 +1,138 @@
+/* League Spartan, self-hosted. License: assets/fonts/LICENSE.txt */
+@font-face {
+  font-family: "League Spartan";
+  src: url("fonts/league-spartan.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  --mist: #e7efea;   /* page background */
+  --sage: #d1dfd8;   /* panels */
+  --ink: #232a41;    /* headings and text */
+  --pine: #2f5747;   /* links and buttons */
+  --navy: #14213d;   /* NOMA(D) */
+  --amber: #fca311;  /* NOMA(D) only */
+  --gutter: clamp(1.25rem, 5vw, 5rem);
+  --measure: 38rem;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--mist);
+  color: var(--ink);
+  font: 350 1.1875rem/1.5 "League Spartan", "Century Gothic", Futura, sans-serif;
+}
+
+main { flex: 1; }
+img { display: block; max-width: 100%; height: auto; }
+h1, h2, h3, p, ul, ol, dl, dd, figure { margin: 0; }
+h1, h2, h3 { font-weight: 300; line-height: 1.1; text-wrap: balance; }
+h1 { font-size: clamp(3.25rem, 9vw, 6.5rem); font-weight: 200; line-height: .95; letter-spacing: -.02em; }
+h2 { font-size: clamp(1.75rem, 3vw, 2.375rem); }
+h3 { font-size: 1.5rem; }
+a { color: var(--pine); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--pine); outline-offset: 4px; border-radius: 2px; }
+
+.wrap { width: 100%; max-width: 84rem; margin-inline: auto; padding-inline: var(--gutter); }
+
+.skip { position: absolute; left: -999rem; }
+.skip:focus { left: 1rem; top: 1rem; z-index: 2; padding: .5rem 1rem; background: #fff; }
+
+/* Header and footer */
+.site-nav { padding-block: 1.5rem; }
+.site-nav ul { display: flex; justify-content: flex-end; gap: 2rem; padding: 0; list-style: none; }
+.site-nav a { display: block; padding-block: .5rem; color: inherit; text-decoration: none; border-bottom: 4px solid transparent; }
+.site-nav a:hover { border-color: var(--sage); }
+.site-nav a[aria-current] { border-color: var(--pine); }
+.site-footer { padding-block: 2.5rem; }
+
+/* Page openings */
+.opening { padding-block: clamp(1.5rem, 5vw, 4rem) clamp(3rem, 7vw, 5.5rem); }
+.opening p { margin-top: 1.5rem; max-width: 34ch; font-size: clamp(1.375rem, 2.4vw, 1.75rem); font-weight: 300; line-height: 1.3; }
+
+/* Portfolio: every piece keeps its own proportions */
+.work { display: grid; grid-template-columns: repeat(12, 1fr); gap: clamp(3rem, 6vw, 5rem) clamp(1.5rem, 3vw, 3rem); }
+.work + .noma, .noma + .work { margin-top: clamp(3.5rem, 7vw, 6rem); }
+.piece { grid-column: span 6; }
+.piece-wide { grid-column: span 7; }
+.piece-narrow { grid-column: span 5; }
+.piece-full { grid-column: 1 / -1; }
+.piece h2 { margin-top: 1.25rem; }
+.piece p { margin-top: .5rem; max-width: var(--measure); }
+.piece .go { font-weight: 500; }
+.shot { display: block; overflow: hidden; background: #fff; border-radius: 4px; }
+.shot img { width: 100%; }
+.shot:hover { outline: 4px solid var(--pine); }
+.shot:focus-visible { outline-offset: 0; }
+.spread { display: grid; grid-template-columns: 1fr 1fr; gap: 6%; padding: 8%; background: var(--sage); }
+
+/* NOMA(D) band */
+.noma { background: var(--navy); color: #e5e5e5; }
+.noma-inner { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; padding-block: clamp(3rem, 7vw, 6rem); }
+.noma h2 { font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 200; line-height: 1; }
+.noma p { margin-top: 1.25rem; max-width: 32rem; }
+.noma a { color: var(--amber); }
+.noma :focus-visible { outline-color: var(--amber); }
+.phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(.75rem, 2vw, 1.75rem); }
+.phones img { width: 100%; border-radius: 6px; }
+.noma .phones img { outline: 1px solid rgb(255 255 255 / .3); }
+
+/* Buttons */
+.button { display: inline-block; padding: .8rem 1.5rem .7rem; border: 0; border-radius: 4px; background: var(--pine); color: #fff; font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
+.button:hover { background: var(--ink); }
+
+/* About */
+.about { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.about img { width: 100%; border-radius: 4px; }
+.prose > * + * { margin-top: 1.1rem; }
+.prose p, .prose li { max-width: var(--measure); }
+.prose ul, .prose ol { padding-left: 1.25rem; }
+.prose li + li { margin-top: .4rem; }
+
+/* Contact */
+.contact { display: grid; gap: 1.5rem; max-width: var(--measure); }
+.contact label { display: block; margin-bottom: .4rem; font-weight: 500; }
+.contact input, .contact textarea { width: 100%; padding: .75rem .9rem .65rem; border: 1px solid #6d8078; border-radius: 4px; background: #fff; color: inherit; font: inherit; }
+.contact textarea { min-height: 11rem; resize: vertical; }
+.contact .button { justify-self: start; }
+.contact-note { max-width: var(--measure); margin-top: 1.5rem; }
+
+/* Case study */
+.case > section { padding-block: clamp(2.5rem, 5vw, 4rem); }
+.case > section + section { border-top: 1px solid #b4c8be; }
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); }
+.figure { margin-block: 2.5rem; }
+.persona img { width: 100%; max-width: 22rem; border-radius: 4px; }
+.persona blockquote { margin-inline: 0; font-size: 1.375rem; font-weight: 300; line-height: 1.35; max-width: 30ch; }
+.persona dt, .aside h3 { font-size: 1.1875rem; font-weight: 600; line-height: 1.5; }
+.persona dd + dt { margin-top: .75rem; }
+.wireframes { max-width: 60rem; }
+.storyboard { background: #fff; border-radius: 4px; padding: 1rem; max-width: 52rem; }
+.storyboard img { width: 100%; }
+.noma-help { max-width: 21rem; }
+
+/* Viewer for embedded pieces */
+.viewer { width: min(96vw, 80rem, calc(82vh * var(--ratio, 1.6))); max-width: none; max-height: none; padding: 0; border: 0; border-radius: 4px; background: var(--ink); color: #fff; }
+.viewer::backdrop { background: rgb(20 33 61 / .8); }
+.viewer-bar { display: flex; align-items: center; gap: 1.5rem; padding: .6rem 1rem; }
+.viewer-bar p { flex: 1; }
+.viewer-bar a, .viewer-bar button { color: #fff; }
+.viewer-bar button { padding: .35rem .9rem .25rem; border: 1px solid #fff; border-radius: 4px; background: none; font: inherit; cursor: pointer; }
+.viewer-bar :focus-visible { outline-color: #fff; }
+.viewer iframe { display: block; width: 100%; aspect-ratio: var(--ratio, 1.6); border: 0; background: #fff; }
+
+@media (max-width: 48rem) {
+  .piece, .piece-wide, .piece-narrow { grid-column: 1 / -1; }
+  .noma-inner, .about, .split { grid-template-columns: 1fr; }
+  .about img { max-width: 24rem; }
+  .site-nav ul { justify-content: flex-start; gap: 1.5rem; }
+}

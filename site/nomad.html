@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NOMA(D) Mobile App Case Study | Erick Piller</title>
+  <meta name="description" content="Case study of NOMA(D), a mobile app concept offering a virtual experience of the New Orleans Museum of Art.">
+  <link rel="canonical" href="https://www.erickpiller.me/nomad">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOMA(D) Mobile App Case Study | Erick Piller">
+  <meta property="og:description" content="Case study of NOMA(D), a mobile app concept offering a virtual experience of the New Orleans Museum of Art.">
+  <meta property="og:url" content="https://www.erickpiller.me/nomad">
+  <meta property="og:image" content="https://www.erickpiller.me/assets/img/storyline-demo.webp">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/league-spartan.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="./">Home</a></li>
+        <li><a href="about">About Me</a></li>
+        <li><a href="contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="opening wrap">
+      <h1>Case Study: NOMA(D) Mobile App</h1>
+    </div>
+    <div class="noma">
+      <div class="noma-inner wrap">
+        <div>
+          <p>I envisioned NOMA(D) as a mobile app that could provide users with a virtual experience of the New Orleans Museum of Art. I started development in January of 2022 and finished two months later, in early March.</p>
+          <p class="noma-help"><img src="assets/img/nomad-help.webp" width="338" height="241" alt="NOMA(D) instructions overlay. Navigating the museum: tap once to select, tap twice to move, tap and drag to look. Viewing an artwork: pinch to zoom, tap and drag to pan, tap twice to exit."></p>
+        </div>
+        <div class="phones">
+          <img src="assets/img/nomad-home.webp" width="368" height="640" alt="Start screen with a photo of the museum, a short history, and an Enter button">
+          <img src="assets/img/nomad-artwork.webp" width="368" height="640" alt="Artwork screen describing a 1788 portrait of Marie Antoinette">
+          <img src="assets/img/nomad-messages.webp" width="368" height="640" alt="Message inbox with two replies">
+        </div>
+      </div>
+    </div>
+
+    <div class="case wrap">
+      <section>
+        <div class="prose">
+          <h2>Initial Research</h2>
+          <p>Interviews revealed that some people desired an alternative to visiting the museum in person during the COVID-19 pandemic. However, interviewees also expressed some skepticism about the effectiveness of a mobile app. Specifically, they worried about:</p>
+          <ul>
+            <li>A lack of immediacy</li>
+            <li>A lack of agency with respect to navigating the virtual space and examining artworks in detail</li>
+            <li>The inability to ask museum staff questions about the artworks</li>
+          </ul>
+          <p>After conducting interviews, I synthesized my findings and created personas:</p>
+        </div>
+        <div class="split figure">
+          <article class="persona prose">
+            <img src="assets/img/persona-vince.webp" width="640" height="640" alt="Portrait representing the persona Vince Simonson" loading="lazy">
+            <h3>Vince Simonson</h3>
+            <blockquote>I love to explore and have experiences. I only wish I had more time to travel.</blockquote>
+            <p>Vince often uses Google Street View on his laptop to explore places that he doesn’t have the opportunity to visit in person. He’s looking forward to technological improvements that will make virtual experiences more lifelike.</p>
+            <dl>
+              <dt>Age</dt><dd>58</dd>
+              <dt>Occupation</dt><dd>Antique dealer</dd>
+              <dt>Goals</dt><dd>Have an experience that feels authentic. Learn something new.</dd>
+              <dt>Frustrations</dt><dd>Limited ability to move within the virtual space and change vantage points.</dd>
+            </dl>
+          </article>
+          <article class="persona prose">
+            <img src="assets/img/persona-celeste.webp" width="640" height="640" alt="Portrait representing the persona Celeste Weeks" loading="lazy">
+            <h3>Celeste Weeks</h3>
+            <blockquote>When I look at great art, I feel like I can see right into the artist’s soul.</blockquote>
+            <p>Celeste loves to visit art museums, but because of the COVID-19 pandemic, she’s been reluctant to go as often as she used to. While she’s open to the idea of virtual tours, she wishes she could ask questions and see the art up close.</p>
+            <dl>
+              <dt>Age</dt><dd>35</dd>
+              <dt>Occupation</dt><dd>Yoga instructor</dd>
+              <dt>Goals</dt><dd>Learn about artwork and artists. Appreciate art while limiting exposure to COVID-19.</dd>
+              <dt>Frustrations</dt><dd>Cannot ask museum staff questions about artworks. Unable to view a high level of detail.</dd>
+            </dl>
+          </article>
+        </div>
+        <div class="prose">
+          <p>By creating a storyboard, I arrived at the idea of creating an in-app messaging system to address one of Celeste’s concerns:</p>
+          <div class="storyboard"><img src="assets/img/nomad-storyboard.webp" width="792" height="612" alt="Six-panel storyboard. Celeste sees art during a virtual tour, is confused, types a question in the app, taps submit, gets a quick response, and is happy." loading="lazy"></div>
+          <p>Then, as I shifted from the initial research to the design phase of the project, I mapped <a href="https://docs.google.com/drawings/d/1603U0MiOT1YvH_vPzO2BOYqcRVwIkIaJrv0XTF8YNdw/edit?usp=sharing">user journeys</a> that could provide a closer look at how the app might address common pain points.</p>
+        </div>
+      </section>
+
+      <section>
+        <div class="prose">
+          <h2>Wireframes and Lo-Fi Prototype</h2>
+          <p>After some early sketches, I used Figma to create wireframes.</p>
+        </div>
+        <div class="phones wireframes figure">
+          <img src="assets/img/wireframe-home.webp" width="360" height="800" alt="Wireframe of the home screen with a Start button and latest news" loading="lazy">
+          <img src="assets/img/wireframe-artwork.webp" width="360" height="800" alt="Wireframe of an artwork screen with Interact, Audio Tour, and Question buttons" loading="lazy">
+          <img src="assets/img/wireframe-question.webp" width="360" height="800" alt="Wireframe of the question form with subject and message fields" loading="lazy">
+        </div>
+        <div class="prose">
+          <p>I then transformed the wireframes into low-fidelity prototypes to experiment with different user flows.</p>
+          <p><a class="button" href="https://www.figma.com/proto/RT7r508XMEcjAX0KvpMD2U/Portfolio-Project-1-%28Revision%29?node-id=25%3A5818&amp;scaling=scale-down&amp;page-id=0%3A1&amp;starting-point-node-id=25%3A5818">View low-fidelity prototype</a></p>
+        </div>
+      </section>
+
+      <section class="split">
+        <div class="prose">
+          <h2>Usability Study</h2>
+          <p>After I converted my wireframes to lo-fi prototypes using Figma, I conducted a moderated usability study.</p>
+          <p>During the usability study, the moderator asked participants to complete the following tasks:</p>
+          <ol>
+            <li>Open the app and begin the virtual tour.</li>
+            <li>Move forward and backwards. Look left and right.</li>
+            <li>Approach an artwork displayed in the first room and select it.</li>
+            <li>Leave the artwork and enter another room in the museum.</li>
+          </ol>
+          <p>Participants performed the first task without issue, and all completed the second and fourth tasks as well, though one participant found it necessary to open the “Instructions” overlay.</p>
+          <p>The most common pain point was task three—in particular, selecting an artwork. This finding inspired me to develop a new way of highlighting selectable objects in later iterations of the design.</p>
+        </div>
+        <div class="prose aside">
+          <h3>Primary Research Question</h3>
+          <p>Can touchscreen users successfully move through the virtual space and select artworks?</p>
+          <h3>Key Performance Indicators</h3>
+          <p>Time on task, conversion rates, and system usability scale.</p>
+          <h3>System Usability Scale</h3>
+          <p>Participants will score the following five statements by selecting one of five responses that range from “Strongly Disagree” to “Strongly Agree.”</p>
+          <ul>
+            <li>I find the app unnecessarily complex.</li>
+            <li>I think the app is easy to use.</li>
+            <li>I imagine that most people would learn to use this app quickly.</li>
+            <li>I feel confident using the app.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="prose">
+        <h2>Mockups and Hi-Fi Prototype</h2>
+        <p>This process ultimately resulted in the mockups and high-fidelity prototypes, which I created in Figma.</p>
+        <p><a class="button" href="https://www.figma.com/proto/RT7r508XMEcjAX0KvpMD2U/Portfolio-Project-1-(Revision)?node-id=172%3A5356&amp;scaling=scale-down&amp;page-id=172%3A5355&amp;starting-point-node-id=172%3A5356">View high-fidelity prototype</a></p>
+      </section>
+
+      <section class="prose">
+        <h2>Accessibility</h2>
+        <p>From start to finish, I kept universal design principles in mind and worked to ensure accessibility:</p>
+        <ul>
+          <li>The foreground and background colors have a <a href="https://webaim.org/resources/contrastchecker/?fcolor=E5E5E5&amp;bcolor=14213D">contrast ratio of 12.68:1</a>.</li>
+          <li>All animations are between 150 and 500 milliseconds in length and can be disabled.</li>
+          <li>The use of paragraph styles, alt-text, and other web accessibility measures ensures compatibility with assistive technologies such as screen readers.</li>
+          <li>Universally recognizable iconography supplements and in some cases replaces English language text.</li>
+          <li>Users can employ a range of devices to interact with the virtual environment, including a touchscreen, game controller, or VR headset.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <a href="https://www.linkedin.com/in/erick-piller/">LinkedIn</a>
+  </footer>
+</body>
+</html>
