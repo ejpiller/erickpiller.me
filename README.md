@@ -17,7 +17,7 @@ Interrobang is linked at interrobang.fyi. The Storyline courses, Remove Line Bre
 
 The site shows an editor at work. Blue pencil (`--pencil`) is reserved for edits, links, and buttons; everything else is navy, cool gray, or white, so the projects supply the color. Colors are set at the top of `site/assets/style.css`.
 
-Type: Schibsted Grotesk throughout, self-hosted.
+Type: Schibsted Grotesk throughout, with Covered By Your Grace for the handwritten marks. Both are self-hosted.
 
 ## Preview locally
 
